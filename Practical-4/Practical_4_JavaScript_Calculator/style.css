@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3fa;
+    display: flex;
+    justify-content: center;
+    padding: 35px 12px;
+}
+.calculator {
+    background: white;
+    width: 360px;
+    padding: 25px;
+    border: 1px solid #ccd6e2;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000018;
+}
+input { width: 100%; padding: 10px; margin: 8px 0 16px; box-sizing: border-box; }
+button { padding: 9px; margin: 4px 2px; cursor: pointer; }
+#result { color: #173b67; }

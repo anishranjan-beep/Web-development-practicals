@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f6fc;
+    color: #222;
+}
+header {
+    background: #173b67;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 16px;
+    display: inline-block;
+}
+nav a:hover {
+    background: #f2b84b;
+    color: #173b67;
+    border-radius: 5px;
+}
+main { max-width: 850px; margin: 25px auto; padding: 0 18px; }
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border: 1px solid #d5dfeb;
+    border-radius: 8px;
+}
+.course-box {
+    display: inline-block;
+    background: #dceaff;
+    border: 2px solid #173b67;
+    border-radius: 7px;
+    padding: 18px;
+    margin: 8px;
+    font-weight: bold;
+}
+footer { text-align: center; background: #173b67; color: white; padding: 14px; }
